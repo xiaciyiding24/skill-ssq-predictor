@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/skill-ssq-predictor。阅读 SKILL.md 后，用 ssq-predictor 分析下一期双色球号码，并解释各模型的依据。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/skill-ssq-predictor.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 无 API Key · 仅供数学研究与娱乐 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 基于 **12 种数学模型集成** 与 **自我迭代机制** 的双色球预测工具。
 当前版本: **v2.3**（开奖时程 + 逐模型对账 + JSON/可复现输出）
 
