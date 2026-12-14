@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": "2026-07-27T01:12:51.284241",
+    "target_issue": "2026084",
+    "reds": [
+      9,
+      14,
+      15,
+      16,
+      18,
+      22
+    ],
+    "blue": 4,
+    "confidence": 6.5974,
+    "model_weights": {
+      "frequency": 0.12,
+      "hot_cold": 0.1,
+      "gap": 0.13,
+      "markov": 0.1,
+      "bayesian": 0.12,
+      "sum_value": 0.08,
+      "odd_even": 0.07,
+      "big_small": 0.07,
+      "consecutive": 0.06,
+      "tail_number": 0.05,
+      "ac_value": 0.05,
+      "span": 0.05
+    }
+  },
+  {
+    "timestamp": "2026-08-07T15:58:21.090343",
+    "target_issue": "2026086",
+    "reds": [
+      2,
+      10,
+      15,
+      19,
+      21,
+      33
+    ],
+    "blue": 1,
+    "confidence": 5.6818,
+    "model_weights": {
+      "frequency": 0.12,
+      "hot_cold": 0.1,
+      "gap": 0.13,
+      "markov": 0.1,
+      "bayesian": 0.12,
+      "sum_value": 0.08,
+      "odd_even": 0.07,
+      "big_small": 0.07,
+      "consecutive": 0.06,
+      "tail_number": 0.05,
+      "ac_value": 0.05,
+      "span": 0.05
+    }
+  },
+  {
+    "timestamp": "2026-08-25T15:23:55.135600",
+    "target_issue": "2026091",
+    "reds": [
+      4,
+      17,
+      18,
+      24,
+      26,
+      33
+    ],
+    "blue": 4,
+    "confidence": 50.1219,
+    "model_weights": {
+      "frequency": 0.12,
+      "hot_cold": 0.1,
+      "gap": 0.13,
+      "markov": 0.1,
+      "bayesian": 0.12,
+      "sum_value": 0.08,
+      "odd_even": 0.07,
+      "big_small": 0.07,
+      "consecutive": 0.06,
+      "tail_number": 0.05,
+      "ac_value": 0.05,
+      "span": 0.05
+    }
+  },
+  {
+    "timestamp": "2026-08-25T15:51:08.343657",
+    "target_issue": "2026098",
+    "reds": [
+      2,
+      7,
+      14,
+      17,
+      18,
+      21
+    ],
+    "blue": 1,
+    "confidence": 48.9345,
+    "model_weights": {
+      "frequency": 0.12,
+      "hot_cold": 0.1,
+      "gap": 0.13,
+      "markov": 0.1,
+      "bayesian": 0.12,
+      "sum_value": 0.08,
+      "odd_even": 0.07,
+      "big_small": 0.07,
+      "consecutive": 0.06,
+      "tail_number": 0.05,
+      "ac_value": 0.05,
+      "span": 0.05
+    }
+  },
+  {
+    "timestamp": "2026-08-25T15:51:08.344659",
+    "target_issue": "2026098",
+    "reds": [
+      3,
+      8,
+      12,
+      18,
+      20,
+      31
+    ],
+    "blue": 5,
+    "confidence": 51.7571,
+    "model_weights": {
+      "frequency": 0.12,
+      "hot_cold": 0.1,
+      "gap": 0.13,
+      "markov": 0.1,
+      "bayesian": 0.12,
+      "sum_value": 0.08,
+      "odd_even": 0.07,
+      "big_small": 0.07,
+      "consecutive": 0.06,
+      "tail_number": 0.05,
+      "ac_value": 0.05,
+      "span": 0.05
+    }
+  },
+  {
+    "timestamp": "2026-08-25T15:51:08.344659",
+    "target_issue": "2026098",
+    "reds": [
+      1,
+      15,
+      16,
+      19,
+      26,
+      29
+    ],
+    "blue": 3,
+    "confidence": 54.7151,
+    "model_weights": {
+      "frequency": 0.12,
+      "hot_cold": 0.1,
+      "gap": 0.13,
+      "markov": 0.1,
+      "bayesian": 0.12,
+      "sum_value": 0.08,
+      "odd_even": 0.07,
+      "big_small": 0.07,
+      "consecutive": 0.06,
+      "tail_number": 0.05,
+      "ac_value": 0.05,
+      "span": 0.05
+    }
+  }
+]
