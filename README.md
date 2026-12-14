@@ -1,5 +1,17 @@
 # 双色球预测系统 (SSQ Predictor)
 
+<a id="top"></a>
+
+![封面：双色球 概率实验室 — SSQ Predictor · 12-Model Ensemble](assets/cover.png)
+
+> **中文** · 12 种数学模型加权集成，逐模型解释、回测与自我迭代。仅供数学研究与娱乐。
+>
+> **English** · A 12-model ensemble for Double-Color-Ball number analysis with per-model explanations, backtests and self-iterating weights. Mathematics and entertainment only — no winning guarantee.
+
+**中文** · [English](#english)
+
+---
+
 基于 **12 种数学模型集成** 与 **自我迭代机制** 的双色球预测工具。
 当前版本: **v2.3**（开奖时程 + 逐模型对账 + JSON/可复现输出）
 
@@ -179,3 +191,5 @@ python -m pytest -q
 ## English
 
 **Double-color-ball lottery analyzer.** An ensemble of 12 mathematical models projects the next draw's most probable number combinations, with auto-fetching of draw history, next-draw time estimation, per-model breakdowns and self-iterating weight optimization. For entertainment only — no winning guarantee.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
