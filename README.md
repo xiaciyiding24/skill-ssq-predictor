@@ -176,3 +176,6 @@ python -m pytest -q
 ## 许可证
 
 仅供学习和研究使用。
+## English
+
+**Double-color-ball lottery analyzer.** An ensemble of 12 mathematical models projects the next draw's most probable number combinations, with auto-fetching of draw history, next-draw time estimation, per-model breakdowns and self-iterating weight optimization. For entertainment only — no winning guarantee.
