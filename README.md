@@ -4,9 +4,9 @@
 
 ![封面：双色球 概率实验室 — SSQ Predictor · 12-Model Ensemble](assets/cover.png)
 
-> **中文** · 12 种数学模型加权集成，逐模型解释、回测与自我迭代。仅供数学研究与娱乐。
+> **中文** · 双色球号码分析：12 种数学模型加权集成，逐模型分解、回测验证与自我迭代；仅供娱乐，不保证中奖
 >
-> **English** · A 12-model ensemble for Double-Color-Ball number analysis with per-model explanations, backtests and self-iterating weights. Mathematics and entertainment only — no winning guarantee.
+> **English** · SSQ lottery analyzer: 12 weighted math models with per-model breakdowns, backtesting and self-iterating weights. For fun only — no guarantees
 
 **中文** · [English](#english)
 
