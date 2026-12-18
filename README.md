@@ -216,7 +216,7 @@ python -m pytest -q
 
 ## 许可证
 
-仅供学习和研究使用。
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
 ## English
 
 **Double-color-ball lottery analyzer.** An ensemble of 12 mathematical models projects the next draw's most probable number combinations, with auto-fetching of draw history, next-draw time estimation, per-model breakdowns and self-iterating weight optimization. For entertainment only — no winning guarantee.
