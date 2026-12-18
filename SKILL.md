@@ -13,7 +13,9 @@ description: >
   「获取最新双色球开奖结果」「双色球下期开奖时间」「双色球走势分析」「ssq prediction」
   「lottery forecast」「福彩双色球预测」「双色球遗漏」「双色球号码推荐」等。
 version: 2.3.0
-author: meng24
+author: "Skill of Me"
+license: MIT
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch
 ---
 
 # 双色球预测 Skill (SSQ Predictor) v2.3
