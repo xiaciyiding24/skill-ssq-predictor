@@ -5,13 +5,6 @@ display_name_en: SSQ Predictor
 description_zh: "双色球历史数据统计实验与号码组合生成 Skill：提供 12 种模型的逐项说明、加权集成、历史回测与权重迭代。输出仅用于数学研究与娱乐；历史数据不能预测或保证未来中奖。"
 description_en: "A statistical and entertainment skill for China’s Double Color Ball lottery: explains a 12-model ensemble, historical backtests and iterative model weighting. Outputs are experimental combinations only; past draws do not predict or guarantee future results."
 description: "双色球历史数据统计实验 Skill。基于多数据源历史开奖记录执行 12 种模型加权分析，逐模型解释、回测与权重迭代，并可生成娱乐性号码组合。历史结果不代表未来概率，不承诺提高中奖率或中奖；仅供数学研究与娱乐。触发场景：预测双色球、分析开奖历史、模型回测、遗漏与区间走势等。"
-  双色球预测 Skill。基于 12 种数学模型集成与自我迭代机制，
-  从多数据源获取历史开奖记录，通过加权融合推演下一期最有概率中奖的三组号码。
-  支持自动获取最新开奖结果、下期开奖时间推算、逐模型分解、自我迭代优化权重、
-  回测验证、遗漏排行、区间走势分析、JSON 输出。
-  触发词：「预测双色球」「双色球下一期号码」「分析双色球走势」「双色球预测」
-  「获取最新双色球开奖结果」「双色球下期开奖时间」「双色球走势分析」「ssq prediction」
-  「lottery forecast」「福彩双色球预测」「双色球遗漏」「双色球号码推荐」等。
 version: 2.3.0
 author: "Skill of Me"
 license: MIT
